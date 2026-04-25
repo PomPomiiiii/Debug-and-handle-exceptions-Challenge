@@ -1,0 +1,14 @@
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\bin\Debug\net8.0\Starter.exe
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\bin\Debug\net8.0\Starter.deps.json
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\bin\Debug\net8.0\Starter.runtimeconfig.json
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\bin\Debug\net8.0\Starter.dll
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\bin\Debug\net8.0\Starter.pdb
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\Starter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\Starter.AssemblyInfoInputs.cache
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\Starter.AssemblyInfo.cs
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\Starter.csproj.CoreCompileInputs.cache
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\Starter.dll
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\refint\Starter.dll
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\Starter.pdb
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\Starter.genruntimeconfig.cache
+C:\Users\kiell\Desktop\Guided-project-debugging-CSharp-main\Guided-project-debugging-CSharp-main\GuidedProject\.NET8Projects\Starter\obj\Debug\net8.0\ref\Starter.dll
